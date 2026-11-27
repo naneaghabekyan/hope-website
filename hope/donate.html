@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Make a donation · Hope</title>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="donate">
+  <header id="site-header"></header>
+  <main>
+    <div class="wrap form-layout">
+      <form class="form-card" id="donate-form">
+        <p class="eyebrow">Together for lasting change</p>
+        <h1 style="font-size:2rem">Make a donation</h1>
+
+        <div class="step"><span>1</span> Donation frequency</div>
+        <div class="chips" id="freq" style="margin:0">
+          <button type="button" class="chip on" data-value="Monthly">Monthly</button>
+          <button type="button" class="chip" data-value="One-time">One time</button>
+        </div>
+        <p id="freq-note" style="font-size:.8rem;margin-top:8px">*Your donation will be charged every 30 days. You can cancel your monthly donation at any time.</p>
+
+        <div class="step"><span>2</span> Choose a program</div>
+        <select id="program" aria-label="Program" required></select>
+        <div class="thumbs">
+          <button type="button" class="thumb" data-value="after-school"><img src="images/education.jpg" alt=""><b>Education program</b><br><small>Support learning and development for children</small></button>
+          <button type="button" class="thumb" data-value="infrastructure"><img src="images/community.jpg" alt=""><b>Community support</b><br><small>Help families and strengthen communities</small></button>
+          <button type="button" class="thumb" data-value="emergency"><img src="images/emergency.jpg" alt=""><b>Emergency relief</b><br><small>Urgent assistance for families in need</small></button>
+        </div>
+
+        <div class="step"><span>3</span> Amount (USD)</div>
+        <input type="number" id="amount" min="1" placeholder="$ 100" aria-label="Donation amount" required>
+        <div class="chips" id="amounts">
+          <button type="button" class="chip" data-value="25">$25</button>
+          <button type="button" class="chip" data-value="50">$50</button>
+          <button type="button" class="chip" data-value="100">$100</button>
+          <button type="button" class="chip" data-value="other">Other</button>
+        </div>
+
+        <div class="step"><span>4</span> Your details</div>
+        <div class="two">
+          <div><label for="first">First name *</label><input id="first" placeholder="Enter first name" required></div>
+          <div><label for="last">Last name *</label><input id="last" placeholder="Enter last name" required></div>
+          <div><label for="email">Email *</label><input id="email" type="email" placeholder="example@gmail.com" required></div>
+          <div><label for="phone">Phone</label><input id="phone" type="tel" placeholder="+374 00 000 000"></div>
+        </div>
+        <label class="check" style="margin:16px 0"><input type="checkbox"> Keep me updated by email about this program and its progress.</label>
+        <button class="btn btn-block">Continue</button>
+      </form>
+
+      <aside>
+        <h2>Small contributions create big change</h2>
+        <p style="margin:12px 0 24px">Your support helps us provide education, healthcare, and essential resources to those in need.</p>
+        <div class="feature"><span class="avatar" style="background:#fff2cf"><i data-icon="users"></i></span><div><h3>Support communities</h3><p>Help families build stronger futures.</p></div></div>
+        <div class="feature"><span class="avatar" style="background:var(--soft)"><i data-icon="sprout"></i></span><div><h3>Create opportunities</h3><p>Give children access to education.</p></div></div>
+        <div class="feature"><span class="avatar" style="background:#fff2cf"><i data-icon="heart"></i></span><div><h3>Bring hope</h3><p>Be part of meaningful and lasting change.</p></div></div>
+        <img class="blob" src="images/about-valley.jpg" alt="" style="margin-top:20px" loading="lazy">
+      </aside>
+    </div>
+  </main>
+  <div id="site-cta"></div>
+  <footer id="site-footer"></footer>
+  <script src="script.js"></script>
+</body>
+</html>

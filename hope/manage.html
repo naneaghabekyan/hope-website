@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Manage monthly donation · Hope</title>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="manage" data-private="true">
+  <header id="site-header"></header>
+  <main>
+    <div class="wrap dash">
+      <aside class="side" id="sidebar"></aside>
+      <section class="main-panel">
+        <a href="monthly.html" style="color:var(--blue);font-weight:800;font-size:.85rem"><i data-icon="back"></i> Back to monthly donations</a>
+        <h1 style="font-size:1.9rem">Manage monthly donation</h1>
+        <p>Here you can update your donation details for this program.</p>
+        <div class="panel" style="border:1px solid var(--line);margin-top:20px;box-shadow:none">
+          <div class="row-between"><h3 id="m-title"></h3><span class="status">● Active</span></div>
+          <div class="row-between"><span id="m-line"></span><span id="m-next"></span></div>
+          <label for="m-amount">Monthly amount</label>
+          <input id="m-amount" type="number" min="1" placeholder="$ 10">
+          <div class="chips" id="m-amounts">
+            <button class="chip" data-value="10">$10</button><button class="chip" data-value="25">$25</button>
+            <button class="chip" data-value="50">$50</button><button class="chip" data-value="other">Other</button>
+          </div>
+          <button class="btn" id="m-save">Save changes</button>
+          <label>Payment method</label>
+          <div class="summary" style="grid-template-columns:1fr auto;align-items:center"><span><b>Visa •••• 4242</b><br>Expires 12/28</span><button class="btn btn-out">Change card</button></div>
+        </div>
+        <div class="danger-box">
+          <div><h3>Cancel monthly donation</h3><p>You can stop your monthly donations at any time. Your payments will not be processed after cancellation.</p></div>
+          <button class="btn btn-danger" id="m-cancel">Cancel monthly donation</button>
+        </div>
+      </section>
+    </div>
+  </main>
+  <div id="site-cta"></div>
+  <footer id="site-footer"></footer>
+  <script src="script.js"></script>
+</body>
+</html>
