@@ -125,7 +125,7 @@ function renderHeader() {
   const account = user
     ? `<details class="account"><summary aria-label="Account menu"><span class="avatar">${icon("user")}</span>${icon("down")}</summary>
          <div><a href="history.html">Donation history</a><a href="settings.html">Settings</a><button id="signout">Sign out</button></div></details>`
-    : `<a href="#" id="signin">Sign In</a>`;
+    : `<a href="sign_in.html" id="signin" class="${here === "sign_in.html" ? "current" : ""}">Sign In</a>`;
 
   $("#site-header").className = "site-header";
   $("#site-header").innerHTML = `<div class="wrap">
@@ -139,7 +139,6 @@ function renderHeader() {
     </nav></div>`;
 
   $(".menu-btn").onclick = () => $(".nav").classList.toggle("open");
-  if ($("#signin")) $("#signin").onclick = (e) => { e.preventDefault(); localStorage.setItem("hopeUser", JSON.stringify(demoUser)); location.href = "history.html"; };
   if ($("#signout")) $("#signout").onclick = () => { localStorage.removeItem("hopeUser"); location.href = "index.html"; };
 }
 
@@ -154,6 +153,10 @@ function renderSidebar() {
 }
 
 function renderFooter() {
+  const cta = $("#site-cta");
+  const footer = $("#site-footer");
+  if (!cta || !footer) return;
+  
   const isPrivate = document.body.dataset.private;
   $("#site-cta").className = "cta";
   $("#site-cta").innerHTML = `<div class="wrap"><h2>${icon("sprout")} Be part of a kinder, stronger Armenia</h2>

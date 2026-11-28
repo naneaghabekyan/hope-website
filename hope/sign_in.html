@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign In | HOPE</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style_yelena.css">
+</head>
+
+<body data-page="login">
+    <header id="site-header"></header>
+    <main class="login-container">
+        <section class="login-card">
+            <img
+                src="images/hope-logo.png"
+                alt="HOPE Logo"
+                class="login-logo"
+            >
+            <h1>Welcome</h1>
+            <div class="login-tabs">
+                <button class="active" type="button">Sign In</button>
+                <button type="button" onclick="location.href='signup.html'">
+                    Sign Up
+                </button>
+            </div>
+
+            <form class="login-form">
+                <label for="email">Email address or phone</label>
+                <input
+                    type="text"
+                    id="email"
+                    placeholder="Enter your email address or phone"
+                >
+                <label for="password">Password</label>
+        
+                <input
+                    type="password"
+                    id="password"
+                    placeholder="Enter your password"
+                >
+                <a href="#" class="forgot-password">
+                    Forgot password?
+                </a>
+                <button type="submit" class="login-submit">Sign In </button>
+            </form>
+
+            <p class="signup-text">
+                Don't have an account?
+                <a href="signup.html">Sign Up</a>
+            </p>
+
+        </section>
+
+        <div class="login-message">
+            <p>Hope starts<br>with you.</p>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+    <script src="script_yelena.js"></script>
+</body>
+</html>
