@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Sign Up | HOPE</title>
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="style_yelena.css">
+    </head>
+
+    <body data-page="signup">
+        <header id="site-header"></header>
+        <main class="signup-container">
+            <section class="signup-card">
+                <img
+                    src="images/hope-logo.png"
+                    alt="HOPE"
+                    class="signup-logo"
+                >
+                <h1>Create new account</h1>
+                <div class="signup-tabs">
+                    <button type="button" onclick="location.href='sign_in.html'">Sign In</button>
+                    <button class="active" type="button">Sign Up</button>
+                </div>
+
+                <form class="signup-form">
+                    <div class="signup-fields">
+                        <div class="signup-left">
+                            <label for="firstName">First name *</label>
+                            <input 
+                                type="text"
+                                id="firstName"
+                                placeholder="Enter your first name"
+                                required 
+                            >
+                            <!-- required նշանակում է որ պարտադիր է լրացման համար -->
+                            <label for="lastName">Last name *</label>
+                            <input 
+                                type="text"
+                                id="lastName"
+                                placeholder="Enter your last name"
+                                required
+                            >
+
+                            <label for="signupEmail">Email address</label>
+                            <input 
+                                type="email"
+                                id="signupEmail"
+                                placeholder="Enter your email address"
+                                required
+                            >
+
+                            <label for="signupPhone">Phone number</label>
+                            <input 
+                                type="tel"
+                                id="signupPhone"
+                                placeholder="+374 12 34 56 78"
+                            >
+                        </div>
+
+                        <div class="signup-right">
+                            <p class="password-hint">Use at least 8 characters, including a letter and a number.</p>
+
+                            <label for="signupPassword">Password</label>
+                            <input 
+                                type="password"
+                                id="signupPassword"
+                                placeholder="Create a password"
+                                required
+                            >
+
+                            <label for="confirmPassword">Confirm password</label>
+                            <input 
+                                type="password"
+                                id="confirmPassword"
+                                placeholder="Re-enter your password"
+                                required
+                            >
+
+                            <label class="terms">
+                                <input 
+                                    type="checkbox"
+                                    id="terms"
+                                    required
+                                >
+                                <span>
+                                    I agree to HOPE's <a href="#">Terms of Use</a> and <a href="#">Privacy Policy</a>.
+                                </span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="signup-submit">Create Account</button>
+                    <p class="login-text"> 
+                        Already have an account?
+                        <a href="sign_in.html">Sign In</a>
+                    </p>
+                </form>
+            </section>
+        </main>
+        <script src="script.js"></script>
+        <script src="script_yelena.js"></script>
+    </body>
+</html>

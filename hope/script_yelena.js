@@ -1,7 +1,7 @@
 //մուտքի էջ
 function loginPage() {
 
-   const form = document.querySelector(".login-form");
+    const form = document.querySelector(".login-form");
     const emailInput = document.querySelector("#email");
     const passwordInput = document.querySelector("#password");
 
@@ -31,7 +31,8 @@ function loginPage() {
             return;
         }
 
-        alert("All fields are filled!");
+        alert("Login successful!");
+        window.location.href = "profile.html";
     });
     
 }
